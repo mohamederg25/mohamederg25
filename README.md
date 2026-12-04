@@ -1,9 +1,8 @@
-# Mohamed-Erguez-
-My Profile 
+
 # Hi 👋 I'm Mohamed Erguez
 
-🎓 **Computer Engineering Student at ESPRIT**  
-⚙️ Strong interest in **Embedded Systems, System Programming & Smart Applications**  
+ **Computer Engineering Student at ESPRIT | Embedded Systems & IoT Specialization**
+ ⚙️ Strong interest in **Embedded Systems, System Programming & Smart Applications**  
 💻 Background in **Desktop Applications and Software Engineering**
 
 ---
